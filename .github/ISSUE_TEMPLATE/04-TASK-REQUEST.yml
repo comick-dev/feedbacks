@@ -49,6 +49,14 @@ body:
     validations:
       required: true
 
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Upload media (Screenshots / Videos)
+      description: Please add screenshots or videos to help us understand the request. You can also add media in the description above.
+    validations:
+      required: false
+
   - type: input
     id: discord
     attributes:
